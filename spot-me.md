@@ -64,7 +64,7 @@ CREATE TABLE t_spot(
         spot_lat    DECIMAL(9,6) NOT NULL,
         spot_lng    DECIMAL(9,6) NOT NULL,
         spot_desc   VARCHAR(2000),
-        spot_image  VARCHAR(60),
+        spot_img  VARCHAR(60),
    CONSTRAINT t_spot_PK PRIMARY KEY (spot_name, spot_lat, spot_lng)
 )ENGINE=InnoDB;
 ```
