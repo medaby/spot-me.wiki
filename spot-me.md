@@ -4,7 +4,7 @@ pas non plus un produit fini,
 pas même un MVP
 c'est un prototype.
 
-# Projet Spot me
+# Projet Spot-me
 
 le projet spot me permet de géolocaliser des événements, des bon plans, des bonnes tables pour les partager avec une communauté.
 L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable.
