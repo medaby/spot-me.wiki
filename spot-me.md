@@ -20,6 +20,7 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 - accéder aux spots des autres utilisateurs (Tous le monde)
 - Ajouter des spots en favoris (spoter)
 - retrouver ses spots favoris (spoter)
+- consulter ces propres spots
 
 ## acteur du projet
 - visiteur (utilisateur non enregistré): un futur utilisateur qui n'a pas encore créé de compte
