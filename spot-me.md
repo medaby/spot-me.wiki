@@ -35,4 +35,11 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 - A partir du moment où des fonctionnalités sont spécifiés (détaillées): maquettage, charte graphic (couler, iconographie, polices)
 
 
+## Conception et modélisation de la base de données
 
+### Dictionnaire de données
+
+#### Entité: spot
+
+| Attribut | type | longueur/précision | Obligatoire | Exemple |
+| Nom | Text | 200 | Oui | Bowling des dunes
