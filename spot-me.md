@@ -42,4 +42,5 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 #### Entité: spot
 
 | Attribut | type | longueur/précision | Obligatoire | Exemple |
+|---|---|---|---|---|
 | Nom | Text | 200 | Oui | Bowling des dunes
