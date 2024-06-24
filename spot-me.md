@@ -45,4 +45,6 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 |---|---|---|---|---|
 | Nom | Text | 200 | Oui | Bowling des dunes
 | Description | Text|2000|Non| Un super bowling en famille
-| Image | Text | 60 | Non | qsdqsdqs-qsdqsdqs-qsdqsdqs-qsdqsd
+| Image | Text | 60 | Non | qsdqsdqs-qsdqsdqs-qsdqsdqs-qsdqsd.png
+| Latitude | Décimal | 9,6 | Oui | 48.862725
+| Longitude | Décimal | 9,6 | Oui | 2.287592
