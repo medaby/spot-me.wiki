@@ -48,3 +48,10 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 | Image | Text | 60 | Non | qsdqsdqs-qsdqsdqs-qsdqsdqs-qsdqsd.png
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725
 | **Longitude** | Décimal | 9,6 | Oui | 2.287592
+
+### Modèle Conceptuel des Données (MCD)
+https://cdn.discordapp.com/attachments/1184212477119041556/1254785625257939014/MLD_spot.PNG?ex=667ac1ad&is=6679702d&hm=2cbdd11078a453d656605d56e8b32eacf031248a227cd8ea105606cd86de562f&
+
+### Modèle Logique des Données Relationnel (MLD-R)
+https://cdn.discordapp.com/attachments/1184212477119041556/1254785625534500976/EA_spot.PNG?ex=667ac1ad&is=6679702d&hm=15b11e410f29e09c9e23bd380e71939e0836886b1171e18368f0fe8243c78b37&
+
