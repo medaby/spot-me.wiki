@@ -22,7 +22,7 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 - retrouver ses spots favoris (spoter)
 - consulter ces propres spots
 
-## acteur du projet
+## Acteur du projet (rôles)
 - visiteur (utilisateur non enregistré): un futur utilisateur qui n'a pas encore créé de compte
 - Anonyme (utilisateur enregistrer): un utilisateur enregistrer qui n'est pas authentifier
 - spoter (enregistré): utilisateur qui est authentifié et qui partage ces spots (membre actif de l'application)
