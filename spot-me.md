@@ -1,3 +1,9 @@
+Le chef d'oeuvre n'est pas un concours de start-up
+pas une innovation,
+pas non plus un produit fini,
+pas même un MVP
+c'est un prototype.
+
 # Projet Spot me
 
 le projet spot me permet de géolocaliser des événements, des bon plans, des bonnes tables pour les partager avec une communauté.
@@ -5,12 +11,27 @@ L'application s'adresse au grand public et qui utilisera majoritairement son té
 Cependant l'application sera utilisable avec un ordinateur de bureau.
 
 ## principales fonctionnalités : 
-- créer un compte
-- s'authentifier
-- modifier son mot de passe
-- Ajouter des spots 
-- Modifier des spots
-- supprimer des spots
-- accéder aux spots des autres utilisateurs 
-- Ajouter des spots en favoris
-- retrouver ses spots favoris
+- créer un compte (utilisateur non enregistrer: pour créer un compte il faut être visiteur)
+- s'authentifier (utilisateur enregistré)
+- modifier son mot de passe (spoter)
+- Ajouter des spots (spoter)
+- Modifier des spots (spoter)
+- supprimer des spots (spoter)
+- accéder aux spots des autres utilisateurs (Tous le monde)
+- Ajouter des spots en favoris (spoter)
+- retrouver ses spots favoris (spoter)
+
+## acteur du projet
+- visiteur (utilisateur non enregistré): un futur utilisateur qui n'a pas encore créé de compte
+- Anonyme (utilisateur enregistrer): un utilisateur enregistrer qui n'est pas authentifier
+- spoter (enregistré): utilisateur qui est authentifié et qui partage ces spots (membre actif de l'application)
+
+
+## Divers
+- Persona: utilisateur idéal avec son identité, culture, objectifs et frustrations
+- Benchmark, SWOT, MOSCOW
+- Gestion de projet
+- A partir du moment où des fonctionnalités sont spécifiés (détaillées): maquettage, charte graphic (couler, iconographie, polices)
+
+
+
