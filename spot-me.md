@@ -57,3 +57,14 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 
 ![MLD_spot](https://github.com/medaby/spot-me/assets/87339946/f4aeb48b-3606-4bd8-918e-7d8269dc572a)
 
+```sql
+
+CREATE TABLE t_spot(
+        spot_name           VARCHAR (200) NOT NULL ,
+        spot_lat            DECIMAL(9,6) NOT NULL ,
+        spot_lng            DECIMAL(9,6) NOT NULL ,
+        spot_desc           VARCHAR (2000) NOT NULL ,
+        spot_image          VARCHAR (60) NOT NULL,
+   CONSTRAINT ppot_PK PRIMARY KEY (Nom_du_spot,Latitude_du_spot,Longitude)
+)ENGINE=InnoDB;
+```
