@@ -45,7 +45,7 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 |---|---|---|---|---|
 | **Nom** | Text | 200 | Oui | Bowling des dunes
 | Description | Text|2000|Non| Un super bowling en famille
-| Image | Text | 60 | Non | qsdqsdqs-qsdqsdqs-qsdqsdqs-qsdqsd.png
+| Image | Text | 41 | Non | qsdqsdqs-qsdqsdqs-qsdqsdqs-qsdqsd.png
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725
 | **Longitude** | Décimal | 9,6 | Oui | 2.287592
 
@@ -66,7 +66,7 @@ CREATE TABLE t_spot(
    spot_lat   DECIMAL(9,6) NOT NULL,
    spot_lng   DECIMAL(9,6) NOT NULL,
    spot_desc  VARCHAR(2000),
-   spot_img   VARCHAR(60),
+   spot_img   VARCHAR(41),
    CONSTRAINT t_spot_PK PRIMARY KEY (spot_name, spot_lat, spot_lng)
 );
 ```
@@ -86,7 +86,7 @@ CREATE TABLE t_spot(
    spot_lat   DECIMAL(9,6) NOT NULL,
    spot_lng   DECIMAL(9,6) NOT NULL,
    spot_desc  VARCHAR(2000),
-   spot_img   VARCHAR(60),
+   spot_img   VARCHAR(41),
    CONSTRAINT t_spot_UK UNIQUE (spot_name, spot_lat, spot_lng),
    CONSTRAINT t_spot_PK PRIMARY KEY (id)
 );
