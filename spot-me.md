@@ -68,14 +68,24 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 ### Modèle Physique des Données Relationnel (MLD-R)
 ```sql
 
+CREATE TABLE t_categories (
+   category_name VARCHAR(100),
+   CONSTRAINT t_categories_pkey PRIMARY KEY (category_name)
+);
+
 CREATE TABLE t_spot(
    spot_name  VARCHAR(200) NOT NULL,
    spot_lat   DECIMAL(9,6) NOT NULL,
    spot_lng   DECIMAL(9,6) NOT NULL,
    spot_desc  VARCHAR(2000),
    spot_img   VARCHAR(41),
-   CONSTRAINT t_spot_PK PRIMARY KEY (spot_name, spot_lat, spot_lng)
+   category_name   VARCHAR(41),
+   CONSTRAINT t_spots_PK PRIMARY KEY (spot_name, spot_lat, spot_lng),
+   CONSTRAINT t_spots_categories_FK FOREIGN KEY (category_name) REFERENCES t_categories(category_name)
 );
+
+
+
 ```
 
 ## Implémentation de la base de données 
@@ -86,15 +96,27 @@ CREATE TABLE t_spot(
 ```sql
 
 DROP TABLE IF EXISTS t_spots;
+DROP TABLE IF EXISTS t_categories;
 
-CREATE TABLE t_spot(
-   id 	      INT GENERATED ALWAYS AS IDENTITY NOT NULL,
-   spot_name  VARCHAR(200) NOT NULL,
-   spot_lat   DECIMAL(9,6) NOT NULL,
-   spot_lng   DECIMAL(9,6) NOT NULL,
-   spot_desc  VARCHAR(2000),
-   spot_img   VARCHAR(41),
-   CONSTRAINT t_spot_UK UNIQUE (spot_name, spot_lat, spot_lng),
-   CONSTRAINT t_spot_PK PRIMARY KEY (id)
+CREATE TABLE t_categories (
+   id_category INT GENERATED ALWAYS AS IDENTITY,
+   category_name VARCHAR(100) NOT NULL,
+   CONSTRAINT t_categories_PK PRIMARY KEY (id_category),
+   CONSTRAINT t_categories_UK UNIQUE (category_name)
+);
+
+CREATE TABLE t_spots (
+	id_spot INT GENERATED ALWAYS AS IDENTITY,
+	spot_name VARCHAR(200) NOT NULL,
+	spot_lat DECIMAL(9,6) NOT NULL,
+	spot_lng DECIMAL(9,6) NOT NULL,
+	spot_desc VARCHAR(2000),
+	spot_img VARCHAR(41),
+	spot_category_id INT,
+	CONSTRAINT t_spots_PK PRIMARY KEY (id_spot),
+	CONSTRAINT t_spots_UK UNIQUE (spot_name, spot_lat, spot_lng),
+	CONSTRAINT t_spots_categories_FK 
+		FOREIGN KEY (spot_category_id) 
+		REFERENCES t_categories(id_category) 
 );
 ```
