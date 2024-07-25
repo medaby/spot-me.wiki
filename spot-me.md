@@ -49,6 +49,13 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725
 | **Longitude** | Décimal | 9,6 | Oui | 2.287592
 
+
+#### Entité: catégorie
+
+| Attribut | type | longueur/précision | Obligatoire | Exemple 
+|---|---|---|---|---|
+| **Nom** | Text | 100 | Oui | Restaurant, Bar, Hôtel
+
 ### Modèle Conceptuel des Données (MCD)
 
 ![EA_spot](https://github.com/medaby/spot-me/assets/87339946/0ed08d1c-4e5b-42aa-b8ae-b7e372149991)
