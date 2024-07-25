@@ -57,12 +57,12 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 | **Nom** | Text | 100 | Oui | Restaurant, Bar, Hôtel
 
 ### Modèle Conceptuel des Données (MCD)
+![352103326-377bbdf4-021e-40b5-b9eb-4a9ecc96e52c](https://github.com/user-attachments/assets/71c206aa-93cf-477a-b226-c15859df0c9c)
 
-![EA_spot](https://github.com/medaby/spot-me/assets/87339946/0ed08d1c-4e5b-42aa-b8ae-b7e372149991)
 
 ### Modèle Logique des Données Relationnel (MLD-R)
 
-![MLD_spot](https://github.com/medaby/spot-me/assets/87339946/f4aeb48b-3606-4bd8-918e-7d8269dc572a)
+![352103364-cae7c625-f47d-497a-a8d9-c65cd1cfa663-2](https://github.com/user-attachments/assets/4f327d5a-f6eb-4c5f-97d6-d53f82017d16)
 
 
 ### Modèle Physique des Données Relationnel (MLD-R)
