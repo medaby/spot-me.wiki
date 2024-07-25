@@ -65,7 +65,7 @@ Cependant l'application sera utilisable avec un ordinateur de bureau.
 ![352103364-cae7c625-f47d-497a-a8d9-c65cd1cfa663-2](https://github.com/user-attachments/assets/4f327d5a-f6eb-4c5f-97d6-d53f82017d16)
 
 
-### Modèle Physique des Données Relationnel (MLD-R)
+### Modèle Physique des Données Relationnel (MPD-R)
 ```sql
 
 CREATE TABLE t_categories (
